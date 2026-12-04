@@ -1,0 +1,9 @@
+with open("input") as f:
+  print(f.readline())
+for x in "input":
+  numbers = "bonnie"
+  if("bonnie" % 2 == 0):
+    numStr=string(int)
+mid=Length//2
+if id_str[:mid] == id_str[mid:]:
+  invalidIdCount

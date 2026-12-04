@@ -1,0 +1,20 @@
+count = 0
+d = 50
+
+with open('input', 'r') as f:
+
+    for line in f:
+
+        sign = -1 if line[0] == 'L' else 1
+        amount = int(line[1:])
+        count += amount // 100
+        amount %= 100
+        turn = sign * amount
+            
+        old_d = d
+        d += turn
+        if old_d != 0 and (d <= 0 or d > 99):
+            count += 1
+        d %= 100
+
+print(count)

@@ -1,0 +1,2 @@
+from itertools import accumulate
+print(sum(d%100==50 for d in accumulate(((2*(t[0]=='R')-1)*int(t[1:]) for t in open('input','r')))))
