@@ -4,7 +4,6 @@ def calculate_distance(program: str) -> int:
   current_pos = 0
   total_distance = 0
 
-  # .strip() removes any trailing newlines or accidental spaces at the start/end
   for color in program.strip():
     target_pos = color_positions[color]
 
@@ -18,8 +17,6 @@ def calculate_distance(program: str) -> int:
 
   return total_distance
 
-
-# Open and read the text file
 with open('input.txt', 'r', encoding='utf-8') as file:
   puzzle_input = file.read()
 
